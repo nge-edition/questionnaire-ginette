@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionnaire de Clarification Éditoriale - Ginette Nzeba Nyembwe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .header h2 {
+            font-size: 20px;
+            font-weight: 400;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.8;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .intro {
+            background: #f7fafc;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+
+        .intro p {
+            margin-bottom: 10px;
+            color: #2d3748;
+        }
+
+        .intro strong {
+            color: #667eea;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-number {
+            background: rgba(255,255,255,0.2);
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: 700;
+        }
+
+        .question {
+            margin-bottom: 30px;
+            background: #f7fafc;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .question-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: start;
+        }
+
+        .question-number {
+            background: #667eea;
+            color: white;
+            min-width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            font-size: 14px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .question-text {
+            flex: 1;
+        }
+
+        .sub-question {
+            font-style: italic;
+            color: #4a5568;
+            margin: 10px 0 15px 0;
+            font-size: 15px;
+        }
+
+        .options {
+            margin: 15px 0;
+        }
+
+        .option {
+            display: flex;
+            align-items: start;
+            padding: 12px;
+            margin-bottom: 8px;
+            background: white;
+            border-radius: 6px;
+            border: 2px solid #e2e8f0;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .option:hover {
+            border-color: #667eea;
+            background: #f7fafc;
+        }
+
+        .option input[type="checkbox"],
+        .option input[type="radio"] {
+            margin-right: 12px;
+            margin-top: 3px;
+            cursor: pointer;
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        .option label {
+            cursor: pointer;
+            color: #2d3748;
+            flex: 1;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 100px;
+            padding: 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 15px;
+            resize: vertical;
+            transition: border-color 0.3s ease;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        input[type="text"],
+        input[type="date"] {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 15px;
+            transition: border-color 0.3s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="date"]:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background: white;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        th {
+            background: #2d3748;
+            color: white;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        td {
+            font-size: 14px;
+        }
+
+        td input[type="checkbox"] {
+            cursor: pointer;
+            width: 20px;
+            height: 20px;
+        }
+
+        .priority-input {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+        }
+
+        .priority-input label {
+            min-width: 80px;
+            font-weight: 600;
+            color: #2d3748;
+        }
+
+        .priority-input input {
+            width: 60px;
+            margin-left: 10px;
+        }
+
+        .note {
+            background: #fff5e1;
+            border-left: 4px solid #f6ad55;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            font-size: 14px;
+            color: #744210;
+        }
+
+        .list-input {
+            margin: 15px 0;
+        }
+
+        .list-input input {
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            background: #f7fafc;
+            padding: 30px;
+            text-align: center;
+            border-top: 2px solid #e2e8f0;
+        }
+
+        .footer h3 {
+            color: #2d3748;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .footer p {
+            color: #4a5568;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .signature-section {
+            margin-top: 30px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .signature-field {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .signature-field label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2d3748;
+        }
+
+        .submit-section {
+            text-align: center;
+            margin-top: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+            border-radius: 8px;
+        }
+
+        .btn-submit {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 0;
+                border-radius: 0;
+            }
+
+            .header {
+                padding: 30px 20px;
+            }
+
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .header h2 {
+                font-size: 18px;
+            }
+
+            .content {
+                padding: 20px 15px;
+            }
+
+            .section-title {
+                font-size: 18px;
+                padding: 12px 15px;
+            }
+
+            .question {
+                padding: 20px 15px;
+            }
+
+            table {
+                font-size: 12px;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+        }
+
+        .info-box {
+            background: #e6fffa;
+            border-left: 4px solid #38b2ac;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+
+        .info-box strong {
+            color: #234e52;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📝 Questionnaire de Clarification Éditoriale</h1>
+            <h2>Projet de livre : LEADERSHIP DISCIPLINÉ</h2>
+            <p>Ce questionnaire permettra de définir précisément l'orientation, la structure et le contenu de votre livre pour un impact maximal le 8 mars et au-delà.</p>
+        </div>
+
+        <div class="content">
+            <div class="intro">
+                <p><strong>Chère Ginette,</strong></p>
+                <p>Avant de restructurer votre livre, j'ai besoin de clarifications essentielles pour m'assurer que le produit final correspondra exactement à vos attentes et objectifs. Ce questionnaire vous aidera à préciser votre vision.</p>
+                <p><strong>Instruction :</strong> Répondez le plus spontanément et honnêtement possible. Il n'y a pas de "bonne" ou "mauvaise" réponse. L'important est de clarifier votre intention profonde.</p>
+            </div>
+
+            <!-- SECTION I -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-number">I</span>
+                    <span>CLARIFICATION DE L'OBJECTIF PRINCIPAL</span>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">1</span>
+                        <span class="question-text">La vraie raison d'être de ce livre</span>
+                    </div>
+                    <p class="sub-question">Complétez cette phrase : "Dans 2 ans, je veux qu'on dise de ce livre : ..."</p>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" id="q1a" name="q1" value="A">
+                            <label for="q1a"><strong>A.</strong> "C'est le livre qui raconte le parcours inspirant de Ginette Nzeba Nyembwe"</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q1b" name="q1" value="B">
+                            <label for="q1b"><strong>B.</strong> "C'est un excellent livre sur le leadership féminin africain, écrit par une experte reconnue"</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q1c" name="q1" value="C">
+                            <label for="q1c"><strong>C.</strong> "C'est le livre qui m'a donné des outils concrets pour mieux diriger"</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q1d" name="q1" value="D">
+                            <label for="q1d"><strong>D.</strong> "C'est un livre qui fait à la fois A, B et C"</label>
+                        </div>
+                    </div>
+                    <div class="note">
+                        <strong>Si vous avez coché D, classez A, B, et C par ordre de priorité (1 = plus important) :</strong>
+                    </div>
+                    <div class="priority-input">
+                        <label>A :</label>
+                        <input type="number" name="priority_a" min="1" max="3" placeholder="1, 2 ou 3">
+                    </div>
+                    <div class="priority-input">
+                        <label>B :</label>
+                        <input type="number" name="priority_b" min="1" max="3" placeholder="1, 2 ou 3">
+                    </div>
+                    <div class="priority-input">
+                        <label>C :</label>
+                        <input type="number" name="priority_c" min="1" max="3" placeholder="1, 2 ou 3">
+                    </div>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">2</span>
+                        <span class="question-text">Votre intention première (soyez honnête)</span>
+                    </div>
+                    <p class="sub-question">Quelle affirmation correspond le mieux à ce qui vous a poussée à écrire ce livre ?</p>
+                    <p class="note"><strong>Vous pouvez cocher plusieurs cases, mais classez-les par ordre d'importance dans le champ à droite (1, 2, 3...)</strong></p>
+                    <div class="options">
+                        <div class="option">
+                            <input type="checkbox" id="q2a" name="q2" value="A">
+                            <label for="q2a"><strong>A.</strong> "Je veux que mon parcours soit connu et reconnu professionnellement"</label>
+                            <input type="number" name="q2a_priority" min="1" max="5" placeholder="Priorité" style="width: 80px; margin-left: 10px;">
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q2b" name="q2" value="B">
+                            <label for="q2b"><strong>B.</strong> "Je veux inspirer d'autres femmes à oser diriger"</label>
+                            <input type="number" name="q2b_priority" min="1" max="5" placeholder="Priorité" style="width: 80px; margin-left: 10px;">
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q2c" name="q2" value="C">
+                            <label for="q2c"><strong>C.</strong> "Je veux transmettre ce que j'ai appris pour que d'autres évitent mes erreurs"</label>
+                            <input type="number" name="q2c_priority" min="1" max="5" placeholder="Priorité" style="width: 80px; margin-left: 10px;">
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q2d" name="q2" value="D">
+                            <label for="q2d"><strong>D.</strong> "Je veux contribuer à une réflexion générale sur le leadership féminin en Afrique"</label>
+                            <input type="number" name="q2d_priority" min="1" max="5" placeholder="Priorité" style="width: 80px; margin-left: 10px;">
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q2e" name="q2" value="E">
+                            <label for="q2e"><strong>E.</strong> "Je veux prouver que les femmes africaines peuvent diriger au plus haut niveau"</label>
+                            <input type="number" name="q2e_priority" min="1" max="5" placeholder="Priorité" style="width: 80px; margin-left: 10px;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">3</span>
+                        <span class="question-text">Le message central</span>
+                    </div>
+                    <p class="sub-question">Si le lecteur ne devait retenir QU'UNE SEULE PHRASE après avoir lu votre livre, ce serait :</p>
+                    <p class="note"><em>Écrivez spontanément, sans chercher à être parfaite</em></p>
+                    <textarea name="q3_message" placeholder="Écrivez votre message central ici..."></textarea>
+                </div>
+            </div>
+
+            <!-- SECTION II -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-number">II</span>
+                    <span>CLARIFICATION SUR VOTRE RÔLE DANS LE LIVRE</span>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">4</span>
+                        <span class="question-text">Votre place dans le récit</span>
+                    </div>
+                    <p class="sub-question">Dans ce livre, vous êtes principalement :</p>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" id="q4a" name="q4" value="A">
+                            <label for="q4a"><strong>A.</strong> Le sujet central (le livre raconte MON histoire)</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q4b" name="q4" value="B">
+                            <label for="q4b"><strong>B.</strong> L'auteure-témoin (j'utilise mon expérience pour illustrer des principes généraux)</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q4c" name="q4" value="C">
+                            <label for="q4c"><strong>C.</strong> L'experte-analyste (j'analyse un phénomène dont je fais partie)</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q4d" name="q4" value="D">
+                            <label for="q4d"><strong>D.</strong> La narratrice-guide (je raconte mon parcours pour transmettre des leçons)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">5</span>
+                        <span class="question-text">Votre confort avec la vulnérabilité</span>
+                    </div>
+                    <p class="sub-question">Pour que ce livre devienne vraiment impactant, êtes-vous prête à :</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Niveau de partage</th>
+                                <th>Oui, absolument</th>
+                                <th>Oui, avec réserve</th>
+                                <th>Non, trop personnel</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Raconter vos échecs professionnels</td>
+                                <td><input type="checkbox" name="q5_echecs_oui"></td>
+                                <td><input type="checkbox" name="q5_echecs_reserve"></td>
+                                <td><input type="checkbox" name="q5_echecs_non"></td>
+                            </tr>
+                            <tr>
+                                <td>Partager vos moments de doute</td>
+                                <td><input type="checkbox" name="q5_doute_oui"></td>
+                                <td><input type="checkbox" name="q5_doute_reserve"></td>
+                                <td><input type="checkbox" name="q5_doute_non"></td>
+                            </tr>
+                            <tr>
+                                <td>Décrire des situations de discrimination vécues</td>
+                                <td><input type="checkbox" name="q5_discrim_oui"></td>
+                                <td><input type="checkbox" name="q5_discrim_reserve"></td>
+                                <td><input type="checkbox" name="q5_discrim_non"></td>
+                            </tr>
+                            <tr>
+                                <td>Révéler des décisions difficiles (qui ont eu des conséquences négatives)</td>
+                                <td><input type="checkbox" name="q5_decisions_oui"></td>
+                                <td><input type="checkbox" name="q5_decisions_reserve"></td>
+                                <td><input type="checkbox" name="q5_decisions_non"></td>
+                            </tr>
+                            <tr>
+                                <td>Parler de sacrifices personnels (famille, santé, amitiés)</td>
+                                <td><input type="checkbox" name="q5_sacrifices_oui"></td>
+                                <td><input type="checkbox" name="q5_sacrifices_reserve"></td>
+                                <td><input type="checkbox" name="q5_sacrifices_non"></td>
+                            </tr>
+                            <tr>
+                                <td>Nommer des situations de conflit avec des collègues/supérieurs</td>
+                                <td><input type="checkbox" name="q5_conflits_oui"></td>
+                                <td><input type="checkbox" name="q5_conflits_reserve"></td>
+                                <td><input type="checkbox" name="q5_conflits_non"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- SECTION III -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-number">III</span>
+                    <span>CLARIFICATION SUR LE PUBLIC CIBLE</span>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">6</span>
+                        <span class="question-text">À qui parlez-vous vraiment ?</span>
+                    </div>
+                    <p class="sub-question">Votre lectrice/lecteur idéal·e est :</p>
+                    <p class="note"><strong>Choisissez maximum 2 publics prioritaires et indiquez leur priorité (1 et 2)</strong></p>
+                    <div class="options">
+                        <div class="option">
+                            <input type="checkbox" id="q6a" name="q6" value="A">
+                            <label for="q6a"><strong>A.</strong> Une jeune femme africaine qui débute sa carrière</label>
+                            <input type="number" name="q6a_priority" min="1" max="2" placeholder="1 ou 2" style="width: 70px; margin-left: 10px;">
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q6b" name="q6" value="B">
+                            <label for="q6b"><strong>B.</strong> Une femme cadre qui hésite à postuler à un poste de direction</label>
+                            <input type="number" name="q6b_priority" min="1" max="2" placeholder="1 ou 2" style="width: 70px; margin-left: 10px;">
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q6c" name="q6" value="C">
+                            <label for="q6c"><strong>C.</strong> Un·e dirigeant·e (homme ou femme) qui veut améliorer son leadership</label>
+                            <input type="number" name="q6c_priority" min="1" max="2" placeholder="1 ou 2" style="width: 70px; margin-left: 10px;">
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q6d" name="q6" value="D">
+                            <label for="q6d"><strong>D.</strong> Des décideurs RH et dirigeants qui recrutent des leaders</label>
+                            <input type="number" name="q6d_priority" min="1" max="2" placeholder="1 ou 2" style="width: 70px; margin-left: 10px;">
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q6e" name="q6" value="E">
+                            <label for="q6e"><strong>E.</strong> Vos pairs (autres femmes executives) qui se reconnaîtront</label>
+                            <input type="number" name="q6e_priority" min="1" max="2" placeholder="1 ou 2" style="width: 70px; margin-left: 10px;">
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q6f" name="q6" value="F">
+                            <label for="q6f"><strong>F.</strong> Le grand public sensible aux questions d'égalité professionnelle</label>
+                            <input type="number" name="q6f_priority" min="1" max="2" placeholder="1 ou 2" style="width: 70px; margin-left: 10px;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">7</span>
+                        <span class="question-text">L'usage du livre</span>
+                    </div>
+                    <p class="sub-question">Comment imaginez-vous que votre livre soit utilisé ?</p>
+                    <p class="note"><em>Vous pouvez cocher plusieurs cases</em></p>
+                    <div class="options">
+                        <div class="option">
+                            <input type="checkbox" id="q7a" name="q7" value="A">
+                            <label for="q7a"><strong>A.</strong> Lu en une fois, comme un témoignage inspirant</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q7b" name="q7" value="B">
+                            <label for="q7b"><strong>B.</strong> Consulté régulièrement, comme un guide pratique</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q7c" name="q7" value="C">
+                            <label for="q7c"><strong>C.</strong> Offert en cadeau à d'autres femmes</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q7d" name="q7" value="D">
+                            <label for="q7d"><strong>D.</strong> Utilisé dans des formations/ateliers de leadership</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q7e" name="q7" value="E">
+                            <label for="q7e"><strong>E.</strong> Présenté lors de conférences comme support de crédibilité professionnelle</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q7f" name="q7" value="F">
+                            <label for="q7f"><strong>F.</strong> Discuté en book clubs ou groupes de femmes leaders</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION IV -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-number">IV</span>
+                    <span>CLARIFICATION SUR LE CONTENU ET LE TON</span>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">8</span>
+                        <span class="question-text">Ce qui est NON-NÉGOCIABLE dans votre livre</span>
+                    </div>
+                    <p class="sub-question">Cochez tous les éléments qui DOIVENT absolument figurer dans le livre final :</p>
+                    <div class="options">
+                        <div class="option">
+                            <input type="checkbox" id="q8a" name="q8" value="A">
+                            <label for="q8a"><strong>A.</strong> Mon parcours chronologique complet (de mes débuts à aujourd'hui)</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q8b" name="q8" value="B">
+                            <label for="q8b"><strong>B.</strong> Mes résultats chiffrés et réalisations concrètes</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q8c" name="q8" value="C">
+                            <label for="q8c"><strong>C.</strong> La liste complète de mes prix et distinctions</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q8d" name="q8" value="D">
+                            <label for="q8d"><strong>D.</strong> Des photos de moi en situation professionnelle</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q8e" name="q8" value="E">
+                            <label for="q8e"><strong>E.</strong> Des outils/méthodes que les lecteurs peuvent appliquer</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q8f" name="q8" value="F">
+                            <label for="q8f"><strong>F.</strong> Ma vision pour l'avenir du leadership africain</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q8g" name="q8" value="G">
+                            <label for="q8g"><strong>G.</strong> Des anecdotes personnelles et moments marquants</label>
+                        </div>
+                        <div class="option">
+                            <input type="checkbox" id="q8h" name="q8" value="H">
+                            <label for="q8h"><strong>H.</strong> Une réflexion sur le leadership féminin en général</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">9</span>
+                        <span class="question-text">Le ton que vous souhaitez</span>
+                    </div>
+                    <p class="sub-question">Dans l'écriture, vous voulez être perçue comme :</p>
+                    <p class="note"><strong>Classez de 1 à 5, où 1 = le plus important</strong></p>
+                    <div class="priority-input">
+                        <label>Experte crédible (ton professionnel, factuel) :</label>
+                        <input type="number" name="q9_expert" min="1" max="5" placeholder="1-5">
+                    </div>
+                    <div class="priority-input">
+                        <label>Mentor bienveillante (ton chaleureux, transmission) :</label>
+                        <input type="number" name="q9_mentor" min="1" max="5" placeholder="1-5">
+                    </div>
+                    <div class="priority-input">
+                        <label>Leader authentique (ton direct, sans filtre) :</label>
+                        <input type="number" name="q9_leader" min="1" max="5" placeholder="1-5">
+                    </div>
+                    <div class="priority-input">
+                        <label>Modèle inspirant (ton motivant, optimiste) :</label>
+                        <input type="number" name="q9_modele" min="1" max="5" placeholder="1-5">
+                    </div>
+                    <div class="priority-input">
+                        <label>Analyste lucide (ton réflexif, nuancé) :</label>
+                        <input type="number" name="q9_analyste" min="1" max="5" placeholder="1-5">
+                    </div>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">10</span>
+                        <span class="question-text">Les modèles de livres que vous admirez</span>
+                    </div>
+                    <p class="sub-question">Citez 2-3 livres (ou types de livres) qui correspondent à ce que vous aimeriez produire :</p>
+                    <p class="note"><em>Peu importe le sujet, ce qui compte c'est le style, le ton, la structure</em></p>
+                    <div class="list-input">
+                        <input type="text" name="q10_livre1" placeholder="1. Titre du livre ou type de livre...">
+                        <input type="text" name="q10_livre2" placeholder="2. Titre du livre ou type de livre...">
+                        <input type="text" name="q10_livre3" placeholder="3. Titre du livre ou type de livre...">
+                    </div>
+                    <p class="note"><strong>Si vous n'avez pas de référence précise, décrivez le type de livre :</strong><br>
+                    <em>Ex: "Un livre court et percutant comme...", "Un témoignage intime comme...", "Un guide pratique comme..."</em></p>
+                    <textarea name="q10_description" placeholder="Décrivez le type de livre que vous voulez créer..."></textarea>
+                </div>
+            </div>
+
+            <!-- SECTION V -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-number">V</span>
+                    <span>CLARIFICATION SUR LES CONTRAINTES PRATIQUES</span>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">11</span>
+                        <span class="question-text">Matière première disponible</span>
+                    </div>
+                    <p class="sub-question">Au-delà du document actuel, disposez-vous de :</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Ressource</th>
+                                <th>Oui</th>
+                                <th>Non</th>
+                                <th>Je peux créer/obtenir</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Entretiens déjà enregistrés/transcrits</td>
+                                <td><input type="checkbox" name="q11_entretiens_oui"></td>
+                                <td><input type="checkbox" name="q11_entretiens_non"></td>
+                                <td><input type="checkbox" name="q11_entretiens_creer"></td>
+                            </tr>
+                            <tr>
+                                <td>Discours/présentations que vous avez donnés</td>
+                                <td><input type="checkbox" name="q11_discours_oui"></td>
+                                <td><input type="checkbox" name="q11_discours_non"></td>
+                                <td><input type="checkbox" name="q11_discours_creer"></td>
+                            </tr>
+                            <tr>
+                                <td>Articles/posts que vous avez écrits</td>
+                                <td><input type="checkbox" name="q11_articles_oui"></td>
+                                <td><input type="checkbox" name="q11_articles_non"></td>
+                                <td><input type="checkbox" name="q11_articles_creer"></td>
+                            </tr>
+                            <tr>
+                                <td>Témoignages de collègues/équipes sur votre leadership</td>
+                                <td><input type="checkbox" name="q11_temoignages_oui"></td>
+                                <td><input type="checkbox" name="q11_temoignages_non"></td>
+                                <td><input type="checkbox" name="q11_temoignages_creer"></td>
+                            </tr>
+                            <tr>
+                                <td>Données chiffrées précises sur vos réalisations</td>
+                                <td><input type="checkbox" name="q11_donnees_oui"></td>
+                                <td><input type="checkbox" name="q11_donnees_non"></td>
+                                <td><input type="checkbox" name="q11_donnees_creer"></td>
+                            </tr>
+                            <tr>
+                                <td>Photos professionnelles de qualité</td>
+                                <td><input type="checkbox" name="q11_photos_oui"></td>
+                                <td><input type="checkbox" name="q11_photos_non"></td>
+                                <td><input type="checkbox" name="q11_photos_creer"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">12</span>
+                        <span class="question-text">Votre disponibilité pour approfondir</span>
+                    </div>
+                    <p class="sub-question">Êtes-vous disponible pour des sessions d'entretien approfondies (2-3h) où je vous poserai des questions précises pour extraire des anecdotes et moments-clés ?</p>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" id="q12a" name="q12" value="A">
+                            <label for="q12a"><strong>A.</strong> Oui, sans problème</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q12b" name="q12" value="B">
+                            <label for="q12b"><strong>B.</strong> Oui, mais mon temps est limité</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q12c" name="q12" value="C">
+                            <label for="q12c"><strong>C.</strong> Non, je préfère répondre par écrit</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q12d" name="q12" value="D">
+                            <label for="q12d"><strong>D.</strong> Non, le document actuel contient tout ce que je souhaite partager</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">13</span>
+                        <span class="question-text">Flexibilité sur la longueur</span>
+                    </div>
+                    <p class="sub-question">Le document actuel fait environ 14-15 pages de texte. Seriez-vous ouverte à :</p>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" id="q13a" name="q13" value="A">
+                            <label for="q13a"><strong>A.</strong> Garder exactement cette longueur (14-15 pages)</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q13b" name="q13" value="B">
+                            <label for="q13b"><strong>B.</strong> Augmenter à 20-25 pages de texte pour plus de profondeur</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q13c" name="q13" value="C">
+                            <label for="q13c"><strong>C.</strong> Réduire à 10-12 pages pour un format ultra-concis</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q13d" name="q13" value="D">
+                            <label for="q13d"><strong>D.</strong> Pas de contrainte, le contenu dicte la longueur</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">14</span>
+                        <span class="question-text">Échéancier et priorités</span>
+                    </div>
+                    <p class="sub-question">Le lancement est prévu le 8 mars. Si on manquait de temps, que privilégieriez-vous ?</p>
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" id="q14a" name="q14" value="A">
+                            <label for="q14a"><strong>A.</strong> Respecter absolument le 8 mars, quitte à faire des compromis sur la profondeur</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q14b" name="q14" value="B">
+                            <label for="q14b"><strong>B.</strong> Reporter le lancement pour livrer un produit vraiment abouti</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="q14c" name="q14" value="C">
+                            <label for="q14c"><strong>C.</strong> Lancer une "première édition" le 8 mars et une version enrichie plus tard</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION VI -->
+            <div class="section">
+                <div class="section-title">
+                    <span class="section-number">VI</span>
+                    <span>LA QUESTION FINALE ET DÉCISIVE</span>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">15</span>
+                        <span class="question-text">Votre vision ultime</span>
+                    </div>
+                    <div class="info-box">
+                        <strong>Imaginez que nous sommes le 8 mars.</strong> Vous tenez votre livre terminé dans les mains. Vous êtes face à 50 femmes qui vont le découvrir.
+                    </div>
+                    <p class="sub-question">Complétez ces phrases comme vous les diriez spontanément :</p>
+                    
+                    <p style="margin-top: 20px; margin-bottom: 8px; font-weight: 600; color: #2d3748;">
+                        "J'ai écrit ce livre parce que..."
+                    </p>
+                    <textarea name="q15_pourquoi" placeholder="Complétez cette phrase..."></textarea>
+
+                    <p style="margin-top: 20px; margin-bottom: 8px; font-weight: 600; color: #2d3748;">
+                        "Ce que je veux que vous reteniez, c'est..."
+                    </p>
+                    <textarea name="q15_retenir" placeholder="Complétez cette phrase..."></textarea>
+
+                    <p style="margin-top: 20px; margin-bottom: 8px; font-weight: 600; color: #2d3748;">
+                        "Si après avoir lu ce livre, vous ne faites qu'UNE SEULE CHOSE différemment, ce devrait être..."
+                    </p>
+                    <textarea name="q15_action" placeholder="Complétez cette phrase..."></textarea>
+                </div>
+
+                <div class="question">
+                    <div class="question-title">
+                        <span class="question-number">16</span>
+                        <span class="question-text">SYNTHÈSE PERSONNELLE (Optionnelle mais précieuse)</span>
+                    </div>
+                    <p class="sub-question">Y a-t-il quelque chose d'important que je n'ai pas demandé et que vous souhaitez me dire sur votre vision de ce livre ?</p>
+                    <textarea name="q16_synthese" placeholder="Partagez toute information complémentaire qui vous semble importante..." style="min-height: 150px;"></textarea>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <h3>Merci d'avoir pris le temps de répondre à ces questions</h3>
+            <p>Vos réponses me permettront de vous proposer une architecture éditoriale précise, un plan de restructuration concret, et un calendrier de production réaliste pour aboutir à un livre qui vous ressemble vraiment et atteint vos objectifs.</p>
+            
+            <div class="info-box" style="margin: 20px 0;">
+                <strong>Prochaine étape :</strong> Dès réception de vos réponses, je vous proposerai sous 48-72h :
+                <ul style="text-align: left; margin-top: 10px; margin-left: 20px;">
+                    <li>Une structure éditoriale détaillée (chapitres, longueur, fonction de chaque section)</li>
+                    <li>Un exemple de réécriture d'un chapitre (pour que vous voyiez concrètement la transformation)</li>
+                    <li>Un plan d'action semaine par semaine jusqu'au 8 mars</li>
+                </ul>
+            </div>
+
+            <div class="signature-section">
+                <div class="signature-field">
+                    <label>Date de complétion de ce questionnaire :</label>
+                    <input type="date" name="completion_date">
+                </div>
+                <div class="signature-field">
+                    <label>Signature (nom complet) :</label>
+                    <input type="text" name="signature" placeholder="Ginette Nzeba Nyembwe">
+                </div>
+            </div>
+
+            <div class="submit-section">
+                <p style="color: #4a5568; margin-bottom: 20px; font-size: 14px;">
+                    Une fois le formulaire complété, prenez une capture d'écran complète ou sauvegardez-le en PDF pour me l'envoyer.
+                </p>
+                <button type="button" class="btn-submit" onclick="alert('Formulaire prêt ! Prenez une capture d\'écran ou sauvegardez en PDF, puis envoyez-le par WhatsApp.')">
+                    ✅ J'ai terminé le questionnaire
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sauvegarde automatique dans le localStorage
+        const inputs = document.querySelectorAll('input, textarea, select');
+        
+        // Charger les données sauvegardées
+        window.addEventListener('load', () => {
+            inputs.forEach(input => {
+                const saved = localStorage.getItem(input.name);
+                if (saved && input.type === 'checkbox') {
+                    input.checked = saved === 'true';
+                } else if (saved && input.type === 'radio') {
+                    if (input.value === saved) input.checked = true;
+                } else if (saved) {
+                    input.value = saved;
+                }
+            });
+        });
+
+        // Sauvegarder à chaque changement
+        inputs.forEach(input => {
+            input.addEventListener('change', () => {
+                if (input.type === 'checkbox') {
+                    localStorage.setItem(input.name, input.checked);
+                } else if (input.type === 'radio') {
+                    if (input.checked) localStorage.setItem(input.name, input.value);
+                } else {
+                    localStorage.setItem(input.name, input.value);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
